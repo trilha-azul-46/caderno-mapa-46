@@ -230,7 +230,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
       </svg>
       <div><h1>Swing B3</h1><p>Painel pessoal de swing trade</p></div>
     </div>
-    <span class="sim-badge" id="data-badge">Carregando…</span>
+    <div class="row" style="flex:none;flex-wrap:nowrap"><button class="icon-btn" id="theme-btn" type="button" aria-label="Trocar tema claro ou escuro" title="Tema"></button><span class="sim-badge" id="data-badge">Carregando…</span></div>
   </header>
 
   <!-- HOJE -->
@@ -821,6 +821,25 @@ function buildResult(data, capital, riskPct) {
   window.addEventListener('hashchange', route);
 
   /* ---------- início ---------- */
+  /* tema: auto (segue o celular) -> escuro -> claro */
+  const THEMES = ['auto', 'dark', 'light'];
+  const THEME_ICON = { auto: '\u25D0', dark: '\u263E', light: '\u2600' };
+  const THEME_NAME = { auto: 'Tema automático (segue o celular)', dark: 'Tema escuro', light: 'Tema claro' };
+  let theme = store.get('swing.theme', 'auto');
+  if (!THEMES.includes(theme)) theme = 'auto';
+  function applyTheme(announce) {
+    if (theme === 'auto') document.documentElement.removeAttribute('data-theme');
+    else document.documentElement.setAttribute('data-theme', theme);
+    const b = $('#theme-btn');
+    b.textContent = THEME_ICON[theme]; b.setAttribute('aria-label', THEME_NAME[theme] + '. Toque para trocar.');
+    if (announce) toast(THEME_NAME[theme]);
+  }
+  $('#theme-btn').addEventListener('click', () => {
+    theme = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length];
+    store.set('swing.theme', theme); applyTheme(true);
+  });
+  applyTheme(false);
+
   const badge = $('#data-badge'), status = $('#data-status');
   function dias(iso) { return Math.round((Date.now() - new Date(iso + 'T12:00:00').getTime()) / 864e5); }
   async function carregar() {
