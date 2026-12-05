@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-04",
+ "market": {
+  "ok": false,
+  "close": 167.55,
+  "sma200": 177.36,
+  "text": "BOVA11 abaixo da média de 200 dias: mercado fraco, mais cuidado com compras."
+ },
+ "signals": [
+  {
+   "ticker": "ENEV3",
+   "name": "ENEVA",
+   "kind": "pullback",
+   "date": "2026-12-04",
+   "close": 28.23,
+   "atr14": 0.9543,
+   "rsi2": 8.9,
+   "sma50": 28.39,
+   "sma200": 26.06,
+   "high20": 30.24,
+   "is_new": true
+  },
+  {
+   "ticker": "ENGI11",
+   "name": "ENERGISA",
+   "kind": "pullback",
+   "date": "2026-12-04",
+   "close": 51.89,
+   "atr14": 2.146,
+   "rsi2": 6.7,
+   "sma50": 54.21,
+   "sma200": 51.29,
+   "high20": 58.36,
+   "is_new": true
+  },
+  {
+   "ticker": "MOTV3",
+   "name": "MOTIVA SA",
+   "kind": "pullback",
+   "date": "2026-12-04",
+   "close": 16.55,
+   "atr14": 0.6554,
+   "rsi2": 6.7,
+   "sma50": 17.06,
+   "sma200": 15.71,
+   "high20": 18.56,
+   "is_new": true
+  },
+  {
+   "ticker": "RAIL3",
+   "name": "RUMO S.A.",
+   "kind": "pullback",
+   "date": "2026-12-04",
+   "close": 16.67,
+   "atr14": 0.6455,
+   "rsi2": 4.3,
+   "sma50": 16.77,
+   "sma200": 15.33,
+   "high20": 18.79,
+   "is_new": true
+  }
+ ],
+ "watch": [
+  {
+   "ticker": "B3SA3",
+   "status": "verificar_desdobramento",
+   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  },
+  {
+   "ticker": "SBSP3",
+   "status": "verificar_desdobramento",
+   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  },
+  {
+   "ticker": "RENT3",
+   "status": "verificar_desdobramento",
+   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  },
+  {
+   "ticker": "MGLU3",
+   "status": "verificar_desdobramento",
+   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  },
+  {
+   "ticker": "ELET3",
+   "status": "sem_pregao",
+   "note": "Sem negociação no último pregão."
+  },
+  {
+   "ticker": "EMBR3",
+   "status": "sem_pregao",
+   "note": "Sem negociação no último pregão."
+  },
+  {
+   "ticker": "LREN3",
+   "status": "verificar_desdobramento",
+   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  },
+  {
+   "ticker": "CYRE3",
+   "status": "verificar_desdobramento",
+   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  },
+  {
+   "ticker": "SMFT3",
+   "status": "verificar_desdobramento",
+   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  }
+ ],
+ "analyzed": 40,
+ "universe": [
+  "PETR4",
+  "IBOV11",
+  "VALE3",
+  "ITUB4",
+  "BBDC4",
+  "BPAC11",
+  "BBAS3",
+  "B3SA3",
+  "AXIA3",
+  "PETR3",
+  "SBSP3",
+  "EMBJ3",
+  "RENT3",
+  "EQTL3",
+  "PRIO3",
+  "WEGE3",
+  "ABEV3",
+  "ITSA4",
+  "MGLU3",
+  "VBBR3",
+  "ELET3",
+  "SUZB3",
+  "EMBR3",
+  "UGPA3",
+  "CPLE3",
+  "ENEV3",
+  "RDOR3",
+  "CSMG3",
+  "LREN3",
+  "BBSE3",
+  "GGBR4",
+  "MOTV3",
+  "CYRE3",
+  "ENGI11",
+  "RAIL3",
+  "RADL3",
+  "SMFT3",
+  "ALOS3",
+  "BBDC3",
+  "MULT3"
+ ],
+ "generated_at": "2026-12-05T01:09:32+00:00",
+ "history_source": "arquivos anuais",
+ "disclaimer": "Sinais seguem regras fixas e não garantem lucro. Isto não é recomendação de investimento."
+}
