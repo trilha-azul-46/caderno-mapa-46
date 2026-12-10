@@ -1,60 +1,21 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "market": {
   "ok": false,
-  "close": 165.1,
-  "sma200": 177.18,
+  "close": 165.88,
+  "sma200": 177.08,
   "text": "BOVA11 abaixo da média de 200 dias: mercado fraco, mais cuidado com compras."
  },
  "signals": [
   {
-   "ticker": "CSMG3",
-   "name": "COPASA",
-   "kind": "pullback",
-   "date": "2026-12-08",
-   "close": 60.35,
-   "atr14": 2.4392,
-   "rsi2": 5.6,
-   "sma50": 57.98,
-   "sma200": 57.41,
-   "high20": 66.8,
-   "is_new": true
-  },
-  {
-   "ticker": "ENEV3",
-   "name": "ENEVA",
-   "kind": "pullback",
-   "date": "2026-12-08",
-   "close": 27.48,
-   "atr14": 0.9513,
-   "rsi2": 3.3,
-   "sma50": 28.39,
-   "sma200": 26.12,
-   "high20": 30.24,
-   "is_new": false
-  },
-  {
-   "ticker": "MOTV3",
-   "name": "MOTIVA SA",
-   "kind": "pullback",
-   "date": "2026-12-08",
-   "close": 16.15,
-   "atr14": 0.6554,
-   "rsi2": 5.6,
-   "sma50": 17.06,
-   "sma200": 15.71,
-   "high20": 18.56,
-   "is_new": true
-  },
-  {
    "ticker": "RAIL3",
    "name": "RUMO S.A.",
    "kind": "pullback",
-   "date": "2026-12-08",
-   "close": 15.74,
-   "atr14": 0.6579,
-   "rsi2": 0.9,
-   "sma50": 16.77,
+   "date": "2026-12-09",
+   "close": 15.52,
+   "atr14": 0.6616,
+   "rsi2": 0.5,
+   "sma50": 16.76,
    "sma200": 15.32,
    "high20": 18.79,
    "is_new": false
@@ -63,14 +24,27 @@
    "ticker": "RDOR3",
    "name": "REDE D OR",
    "kind": "pullback",
-   "date": "2026-12-08",
-   "close": 37.41,
-   "atr14": 1.4166,
-   "rsi2": 1.7,
+   "date": "2026-12-09",
+   "close": 37.36,
+   "atr14": 1.359,
+   "rsi2": 1.6,
    "sma50": 38.35,
-   "sma200": 36.93,
+   "sma200": 36.9,
    "high20": 41.34,
    "is_new": false
+  },
+  {
+   "ticker": "SUZB3",
+   "name": "SUZANO S.A.",
+   "kind": "pullback",
+   "date": "2026-12-09",
+   "close": 50.57,
+   "atr14": 1.6862,
+   "rsi2": 6.4,
+   "sma50": 49.08,
+   "sma200": 46.51,
+   "high20": 56.51,
+   "is_new": true
   }
  ],
  "watch": [
@@ -90,14 +64,14 @@
    "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
   },
   {
-   "ticker": "ELET3",
-   "status": "sem_pregao",
-   "note": "Sem negociação no último pregão."
-  },
-  {
    "ticker": "MGLU3",
    "status": "verificar_desdobramento",
    "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  },
+  {
+   "ticker": "ELET3",
+   "status": "sem_pregao",
+   "note": "Sem negociação no último pregão."
   },
   {
    "ticker": "EMBR3",
@@ -140,8 +114,8 @@
   "WEGE3",
   "ABEV3",
   "ITSA4",
-  "ELET3",
   "MGLU3",
+  "ELET3",
   "VBBR3",
   "SUZB3",
   "EMBR3",
@@ -152,8 +126,8 @@
   "CSMG3",
   "LREN3",
   "BBSE3",
-  "MOTV3",
   "GGBR4",
+  "MOTV3",
   "CYRE3",
   "ENGI11",
   "RAIL3",
@@ -163,7 +137,7 @@
   "BBDC3",
   "MULT3"
  ],
- "generated_at": "2026-12-09T13:05:36+00:00",
+ "generated_at": "2026-12-10T15:36:52+00:00",
  "history_source": "cache",
  "disclaimer": "Sinais seguem regras fixas e não garantem lucro. Isto não é recomendação de investimento."
 }
