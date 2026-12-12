@@ -1,49 +1,49 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "market": {
   "ok": false,
-  "close": 162.94,
-  "sma200": 176.97,
+  "close": 162.67,
+  "sma200": 176.84,
   "text": "BOVA11 abaixo da média de 200 dias: mercado fraco, mais cuidado com compras."
  },
  "signals": [
   {
+   "ticker": "ENEV3",
+   "name": "ENEVA",
+   "kind": "pullback",
+   "date": "2026-12-11",
+   "close": 27.25,
+   "atr14": 0.8951,
+   "rsi2": 9.1,
+   "sma50": 28.41,
+   "sma200": 26.2,
+   "high20": 30.24,
+   "is_new": true
+  },
+  {
    "ticker": "GGBR4",
    "name": "GERDAU",
    "kind": "pullback",
-   "date": "2026-12-10",
-   "close": 24.63,
-   "atr14": 0.896,
-   "rsi2": 7.8,
+   "date": "2026-12-11",
+   "close": 24.35,
+   "atr14": 0.8913,
+   "rsi2": 4.9,
    "sma50": 25.35,
-   "sma200": 23.29,
+   "sma200": 23.31,
    "high20": 26.94,
-   "is_new": true
+   "is_new": false
   },
   {
    "ticker": "RAIL3",
    "name": "RUMO S.A.",
    "kind": "pullback",
-   "date": "2026-12-10",
-   "close": 15.33,
-   "atr14": 0.6472,
+   "date": "2026-12-11",
+   "close": 15.32,
+   "atr14": 0.636,
    "rsi2": 0.3,
-   "sma50": 16.75,
-   "sma200": 15.31,
+   "sma50": 16.74,
+   "sma200": 15.3,
    "high20": 18.79,
-   "is_new": false
-  },
-  {
-   "ticker": "SUZB3",
-   "name": "SUZANO S.A.",
-   "kind": "pullback",
-   "date": "2026-12-10",
-   "close": 50.34,
-   "atr14": 1.6379,
-   "rsi2": 5.0,
-   "sma50": 49.2,
-   "sma200": 46.48,
-   "high20": 56.51,
    "is_new": false
   }
  ],
@@ -64,14 +64,14 @@
    "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
   },
   {
-   "ticker": "ELET3",
-   "status": "sem_pregao",
-   "note": "Sem negociação no último pregão."
-  },
-  {
    "ticker": "MGLU3",
    "status": "verificar_desdobramento",
    "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
+  },
+  {
+   "ticker": "ELET3",
+   "status": "sem_pregao",
+   "note": "Sem negociação no último pregão."
   },
   {
    "ticker": "EMBR3",
@@ -113,9 +113,9 @@
   "PRIO3",
   "WEGE3",
   "ABEV3",
-  "ELET3",
-  "ITSA4",
   "MGLU3",
+  "ITSA4",
+  "ELET3",
   "VBBR3",
   "SUZB3",
   "EMBR3",
@@ -137,7 +137,7 @@
   "BBDC3",
   "MULT3"
  ],
- "generated_at": "2026-12-11T16:44:46+00:00",
+ "generated_at": "2026-12-12T15:46:31+00:00",
  "history_source": "cache",
  "disclaimer": "Sinais seguem regras fixas e não garantem lucro. Isto não é recomendação de investimento."
 }
