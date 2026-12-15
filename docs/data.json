@@ -1,9 +1,9 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "market": {
   "ok": false,
-  "close": 162.67,
-  "sma200": 176.84,
+  "close": 161.5,
+  "sma200": 176.71,
   "text": "BOVA11 abaixo da média de 200 dias: mercado fraco, mais cuidado com compras."
  },
  "signals": [
@@ -11,39 +11,26 @@
    "ticker": "ENEV3",
    "name": "ENEVA",
    "kind": "pullback",
-   "date": "2026-12-11",
-   "close": 27.25,
-   "atr14": 0.8951,
-   "rsi2": 9.1,
-   "sma50": 28.41,
-   "sma200": 26.2,
+   "date": "2026-12-14",
+   "close": 27.2,
+   "atr14": 0.8655,
+   "rsi2": 7.1,
+   "sma50": 28.4,
+   "sma200": 26.23,
    "high20": 30.24,
-   "is_new": true
+   "is_new": false
   },
   {
    "ticker": "GGBR4",
    "name": "GERDAU",
    "kind": "pullback",
-   "date": "2026-12-11",
-   "close": 24.35,
-   "atr14": 0.8913,
-   "rsi2": 4.9,
-   "sma50": 25.35,
-   "sma200": 23.31,
+   "date": "2026-12-14",
+   "close": 23.6,
+   "atr14": 0.8848,
+   "rsi2": 1.6,
+   "sma50": 25.34,
+   "sma200": 23.32,
    "high20": 26.94,
-   "is_new": false
-  },
-  {
-   "ticker": "RAIL3",
-   "name": "RUMO S.A.",
-   "kind": "pullback",
-   "date": "2026-12-11",
-   "close": 15.32,
-   "atr14": 0.636,
-   "rsi2": 0.3,
-   "sma50": 16.74,
-   "sma200": 15.3,
-   "high20": 18.79,
    "is_new": false
   }
  ],
@@ -64,14 +51,14 @@
    "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
   },
   {
-   "ticker": "MGLU3",
-   "status": "verificar_desdobramento",
-   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
-  },
-  {
    "ticker": "ELET3",
    "status": "sem_pregao",
    "note": "Sem negociação no último pregão."
+  },
+  {
+   "ticker": "MGLU3",
+   "status": "verificar_desdobramento",
+   "note": "Salto de preço acima de 30% em um dia. Pode ser desdobramento ou grupamento; confira antes de confiar nas médias."
   },
   {
    "ticker": "EMBR3",
@@ -113,21 +100,21 @@
   "PRIO3",
   "WEGE3",
   "ABEV3",
+  "ELET3",
   "MGLU3",
   "ITSA4",
-  "ELET3",
   "VBBR3",
-  "SUZB3",
   "EMBR3",
+  "SUZB3",
   "UGPA3",
   "CPLE3",
   "ENEV3",
   "RDOR3",
   "CSMG3",
   "LREN3",
-  "BBSE3",
-  "MOTV3",
   "GGBR4",
+  "MOTV3",
+  "BBSE3",
   "CYRE3",
   "ENGI11",
   "RAIL3",
@@ -137,7 +124,7 @@
   "BBDC3",
   "MULT3"
  ],
- "generated_at": "2026-12-12T15:46:31+00:00",
+ "generated_at": "2026-12-15T20:35:32+00:00",
  "history_source": "cache",
  "disclaimer": "Sinais seguem regras fixas e não garantem lucro. Isto não é recomendação de investimento."
 }
