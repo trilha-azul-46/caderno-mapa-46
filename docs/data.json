@@ -1,49 +1,23 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "market": {
   "ok": false,
-  "close": 161.05,
-  "sma200": 176.45,
+  "close": 162.69,
+  "sma200": 176.34,
   "text": "BOVA11 abaixo da média de 200 dias: mercado fraco, mais cuidado com compras."
  },
  "signals": [
   {
-   "ticker": "ENEV3",
-   "name": "ENEVA",
-   "kind": "pullback",
-   "date": "2026-12-16",
-   "close": 27.07,
-   "atr14": 0.8133,
-   "rsi2": 2.5,
-   "sma50": 28.35,
-   "sma200": 26.28,
-   "high20": 30.24,
-   "is_new": false
-  },
-  {
-   "ticker": "GGBR4",
-   "name": "GERDAU",
-   "kind": "pullback",
-   "date": "2026-12-16",
-   "close": 23.57,
-   "atr14": 0.84,
-   "rsi2": 1.5,
-   "sma50": 25.25,
-   "sma200": 23.35,
-   "high20": 26.94,
-   "is_new": false
-  },
-  {
    "ticker": "SUZB3",
    "name": "SUZANO S.A.",
    "kind": "pullback",
-   "date": "2026-12-16",
-   "close": 47.92,
-   "atr14": 1.5484,
-   "rsi2": 4.1,
-   "sma50": 49.61,
-   "sma200": 46.29,
-   "high20": 56.51,
+   "date": "2026-12-17",
+   "close": 46.67,
+   "atr14": 1.5657,
+   "rsi2": 1.6,
+   "sma50": 49.71,
+   "sma200": 46.23,
+   "high20": 56.46,
    "is_new": false
   }
  ],
@@ -133,11 +107,11 @@
   "CYRE3",
   "RADL3",
   "SMFT3",
-  "ALOS3",
   "BBDC3",
+  "ALOS3",
   "MULT3"
  ],
- "generated_at": "2026-12-17T07:30:06+00:00",
+ "generated_at": "2026-12-18T06:53:16+00:00",
  "history_source": "cache",
  "disclaimer": "Sinais seguem regras fixas e não garantem lucro. Isto não é recomendação de investimento."
 }
