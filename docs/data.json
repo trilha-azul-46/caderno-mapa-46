@@ -1,24 +1,37 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "market": {
   "ok": false,
-  "close": 162.69,
-  "sma200": 176.34,
+  "close": 162.3,
+  "sma200": 176.26,
   "text": "BOVA11 abaixo da média de 200 dias: mercado fraco, mais cuidado com compras."
  },
  "signals": [
   {
-   "ticker": "SUZB3",
-   "name": "SUZANO S.A.",
+   "ticker": "CSMG3",
+   "name": "COPASA",
    "kind": "pullback",
-   "date": "2026-12-17",
-   "close": 46.67,
-   "atr14": 1.5657,
-   "rsi2": 1.6,
-   "sma50": 49.71,
-   "sma200": 46.23,
-   "high20": 56.46,
-   "is_new": false
+   "date": "2026-12-18",
+   "close": 59.05,
+   "atr14": 2.3189,
+   "rsi2": 6.1,
+   "sma50": 58.65,
+   "sma200": 57.64,
+   "high20": 66.8,
+   "is_new": true
+  },
+  {
+   "ticker": "ENEV3",
+   "name": "ENEVA",
+   "kind": "pullback",
+   "date": "2026-12-18",
+   "close": 26.86,
+   "atr14": 0.7739,
+   "rsi2": 2.3,
+   "sma50": 28.22,
+   "sma200": 26.34,
+   "high20": 30.24,
+   "is_new": true
   }
  ],
  "watch": [
@@ -82,22 +95,22 @@
   "PETR3",
   "SBSP3",
   "EMBJ3",
+  "ABEV3",
   "EQTL3",
   "RENT3",
-  "ABEV3",
   "PRIO3",
   "WEGE3",
   "ELET3",
   "MGLU3",
   "ITSA4",
-  "EMBR3",
   "VBBR3",
   "SUZB3",
-  "UGPA3",
+  "EMBR3",
   "CPLE3",
+  "UGPA3",
   "ENEV3",
-  "CSMG3",
   "RDOR3",
+  "CSMG3",
   "MOTV3",
   "LREN3",
   "GGBR4",
@@ -111,7 +124,7 @@
   "ALOS3",
   "MULT3"
  ],
- "generated_at": "2026-12-18T06:53:16+00:00",
+ "generated_at": "2026-12-19T06:37:49+00:00",
  "history_source": "cache",
  "disclaimer": "Sinais seguem regras fixas e não garantem lucro. Isto não é recomendação de investimento."
 }
