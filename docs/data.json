@@ -1,39 +1,12 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "market": {
   "ok": false,
-  "close": 162.3,
-  "sma200": 176.26,
+  "close": 165.0,
+  "sma200": 176.17,
   "text": "BOVA11 abaixo da média de 200 dias: mercado fraco, mais cuidado com compras."
  },
- "signals": [
-  {
-   "ticker": "CSMG3",
-   "name": "COPASA",
-   "kind": "pullback",
-   "date": "2026-12-18",
-   "close": 59.05,
-   "atr14": 2.3189,
-   "rsi2": 6.1,
-   "sma50": 58.65,
-   "sma200": 57.64,
-   "high20": 66.8,
-   "is_new": true
-  },
-  {
-   "ticker": "ENEV3",
-   "name": "ENEVA",
-   "kind": "pullback",
-   "date": "2026-12-18",
-   "close": 26.86,
-   "atr14": 0.7739,
-   "rsi2": 2.3,
-   "sma50": 28.22,
-   "sma200": 26.34,
-   "high20": 30.24,
-   "is_new": true
-  }
- ],
+ "signals": [],
  "watch": [
   {
    "ticker": "B3SA3",
@@ -98,13 +71,13 @@
   "ABEV3",
   "EQTL3",
   "RENT3",
-  "PRIO3",
   "WEGE3",
+  "PRIO3",
   "MGLU3",
   "ITSA4",
-  "ELET3",
   "VBBR3",
   "SUZB3",
+  "ELET3",
   "EMBR3",
   "CPLE3",
   "UGPA3",
@@ -118,13 +91,13 @@
   "ENGI11",
   "RAIL3",
   "CYRE3",
-  "RADL3",
   "SMFT3",
   "BBDC3",
+  "RADL3",
   "ALOS3",
-  "MULT3"
+  "VIVT3"
  ],
- "generated_at": "2026-12-21T12:18:58+00:00",
+ "generated_at": "2026-12-22T07:42:53+00:00",
  "history_source": "cache",
  "disclaimer": "Sinais seguem regras fixas e não garantem lucro. Isto não é recomendação de investimento."
 }
