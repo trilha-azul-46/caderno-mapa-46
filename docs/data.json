@@ -1,9 +1,9 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "market": {
   "ok": false,
-  "close": 164.58,
-  "sma200": 175.98,
+  "close": 165.86,
+  "sma200": 175.92,
   "text": "BOVA11 abaixo da média de 200 dias: mercado fraco, mais cuidado com compras."
  },
  "signals": [],
@@ -70,9 +70,9 @@
   "EMBJ3",
   "ABEV3",
   "EQTL3",
-  "WEGE3",
-  "RENT3",
   "PRIO3",
+  "RENT3",
+  "WEGE3",
   "MGLU3",
   "ITSA4",
   "ELET3",
@@ -80,16 +80,16 @@
   "EMBR3",
   "SUZB3",
   "CPLE3",
-  "UGPA3",
   "ENEV3",
+  "UGPA3",
   "CSMG3",
   "RDOR3",
   "MOTV3",
   "LREN3",
   "GGBR4",
+  "RAIL3",
   "BBSE3",
   "ENGI11",
-  "RAIL3",
   "BBDC3",
   "CYRE3",
   "SMFT3",
@@ -97,7 +97,7 @@
   "ALOS3",
   "MULT3"
  ],
- "generated_at": "2026-12-29T08:36:00+00:00",
+ "generated_at": "2026-12-30T08:09:49+00:00",
  "history_source": "cache",
  "disclaimer": "Sinais seguem regras fixas e não garantem lucro. Isto não é recomendação de investimento."
 }
